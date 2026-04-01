@@ -7,11 +7,12 @@ import React, { useState, useEffect } from 'react';
 import { publicRoutes } from 'routes';
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
-import "slick-carousel/slick/slick.css"; 
-import "slick-carousel/slick/slick-theme.css";
+import 'slick-carousel/slick/slick.css';
+import 'slick-carousel/slick/slick-theme.css';
 import { GoogleLogin, GoogleOAuthProvider } from '@react-oauth/google';
 
-const clientId = "957303562690-obspr7p6ci10npk7eamm7taiqolcqajj.apps.googleusercontent.com";
+const clientId =
+  '957303562690-obspr7p6ci10npk7eamm7taiqolcqajj.apps.googleusercontent.com';
 
 export default function Main() {
   const [currentTheme, setCurrentTheme] = useState(initialTheme);
@@ -40,12 +41,8 @@ export default function Main() {
     };
   }, []);
 
-  
-
   return (
-    <GoogleOAuthProvider
-      clientId={clientId}
-    >
+    <GoogleOAuthProvider clientId={clientId}>
       <React.Fragment>
         <ChakraProvider theme={currentTheme}>
           <ToastContainer />

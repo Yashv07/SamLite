@@ -8,7 +8,7 @@ export const DATA_API_CONSTANT = {
   RESET_PASSWORD: 'api/auth/ResetPassword',
   SIGN_IN_OTP: 'api/auth/getOtpForEmail',
   LIST_ORGANIZATION_USERS: 'api/auth/OrganizationUsers',
-    GET_ORGANIZATION_DETAILS_ID: 'api/auth/OrgUserDetailById/',
+  GET_ORGANIZATION_DETAILS_ID: 'api/auth/OrgUserDetailById/',
   UPDATE_USER: 'api/auth/editUser',
   ADD_EMPLOYEE: 'api/auth/CreateUser',
   GET_EMPLOYEE: 'api/auth/getprofiledetails/',
@@ -63,14 +63,14 @@ export const DATA_API_CONSTANT = {
   GET_USERS_DETAILS: 'api/auth/getUserDetails',
   LEAVE_RECORDS_DATA: 'api/leaves/adminleave-summary',
   UPDATE_USER_STATUS: 'api/auth/updateUserStatus',
-  GET_ACTIVE_USERS:'api/auth/Directory/ActiveUsers',
+  GET_ACTIVE_USERS: 'api/auth/Directory/ActiveUsers',
 
-    //Attendance
+  //Attendance
   GET_ATTENDANCE_ISSUES: 'api/attendence/get-attendance-issues',
   POST_RAISE_REQUEST: 'api/attendence/raise-issue',
   GET_PENDING_REQUESTS: 'api/attendence/get-attendance-pending-issues',
   POST_REQUEST_STATUS: 'api/attendence/approve-raise-issue',
-  GET_VIEW_DETAILS:'api/attendence/get-attendance-view',
+  GET_VIEW_DETAILS: 'api/attendence/get-attendance-view',
 
   //Rules start
   GET_LEAVES_RULES: 'api/leaves/get-leave-rules',
@@ -113,11 +113,11 @@ export const DATA_API_CONSTANT = {
   GET_PAYROLL_OVERVIEW: 'api/payroll/get-payroll-overview',
   GET_PAYROLL_LOGS: 'api/payroll/get-payroll-logs',
   FETCH_PAYROLL_USERDETAILS: 'api/payroll/fetch-usersdetails-for-payroll-logs',
-  FETCH_USERS_FOR_PAYSLIP:'api/payroll/fetch-users-for-payslip',
-  VIEW_PAYSLIP_DETAILS:'api/payroll/view-payslip-details',
-    // Attendence export
-   DOWNLOAD_MONTHLY_LOG: 'api/attendence/historical_logs_download',
-   DOWNLOAD_DAILY_LOGS:'api/attendence/daily_logs_download',
+  FETCH_USERS_FOR_PAYSLIP: 'api/payroll/fetch-users-for-payslip',
+  VIEW_PAYSLIP_DETAILS: 'api/payroll/view-payslip-details',
+  // Attendence export
+  DOWNLOAD_MONTHLY_LOG: 'api/attendence/historical_logs_download',
+  DOWNLOAD_DAILY_LOGS: 'api/attendence/daily_logs_download',
 
   //holiday
   ADD_HOLIDAY: 'api/holiday/addholiday',
@@ -144,7 +144,6 @@ export const DATA_API_CONSTANT = {
   NEW_JOINERS_LIST: 'api/dashboard/new-joiners-list',
   SEND_BIRTHDAY_WISH: 'api/dashboard/send-birthday-mail',
   GET_DAILY_THOUGHTS: 'api/dashboard/daily-thoughts',
-
 
   // Task Management
   TASK_MANAGEMENT_LIST_PROJECTS: 'api/Task-Management/admin-projects-details',
@@ -239,19 +238,18 @@ export const DATA_API_CONSTANT = {
 
   EXPORT_TASK_DATA: 'api/Task-Management/export-project-data',
 
- 
   //chatbot api
   CHAT_BOT: 'api/chatbot/ask-chatbot',
 
   TIMELINE_SPRINT_LIST: 'api/Task-Management/get-timeline-sprints',
   TIMELINE_GETEPIC_LIST: 'api/Task-Management/get-epics-by-project',
   TIMELINE_TASK_LIST: 'api/Task-Management/get-epic-tasks-with-sprints',
-  UPDATE_TIMELINE_TASKEPIC:'api/Task-Management/change-task-epic',
-  UPDATE_EPIC_DETAILS:'api/Task-Management/admin-edit-epic',
-  UPDATE_SPRINTS_DETAILS:'api/Task-Management/update-sprint',
-  ADD_TASK_WITH_EPIC:'api/Task-Management/tasks-add-with-epic',
+  UPDATE_TIMELINE_TASKEPIC: 'api/Task-Management/change-task-epic',
+  UPDATE_EPIC_DETAILS: 'api/Task-Management/admin-edit-epic',
+  UPDATE_SPRINTS_DETAILS: 'api/Task-Management/update-sprint',
+  ADD_TASK_WITH_EPIC: 'api/Task-Management/tasks-add-with-epic',
 
-   // Features 
+  // Features
   FEATURE_LIST: 'api/auth/getFeatures',
   ADD_FEATURE: 'api/auth/add-feature',
   ASSIGN_FEATURE: 'api/auth/assign-features',
@@ -259,15 +257,15 @@ export const DATA_API_CONSTANT = {
   DELETE_FEATURE: 'api/auth/delete-feature',
   DELETE_ASSIGNED_FEATURE: 'api/auth/delete-assigned-feature',
 
-   //education api's
+  //education api's
   ADD_EDUCATION: 'api/auth/add-education',
 
   GET_EDUCATION: 'api/auth/education/',
 
-  DOWNLOAD_EDUCATION:'api/auth/education/download/',
+  DOWNLOAD_EDUCATION: 'api/auth/education/download/',
 
   UPDATE_EDUCATION: 'api/auth/update_education',
-  
+
   DELETE_EDUCATION: 'api/auth/delete_education',
 
   //family api's
@@ -288,7 +286,8 @@ export const DATA_API_CONSTANT = {
   GET_ANNOUNCEMENT: 'api/announcement/get_announcement',
   UPDATE_ANNOUNCEMENT: 'api/announcement/update_announcement',
   DELETE_ANNOUNCEMENT: 'api/announcement/delete_announcement',
-  DOWNLOAD_ANNOUNCEMENT : '/api/announcement/download_announcment/:announcement_id',
+  DOWNLOAD_ANNOUNCEMENT:
+    '/api/announcement/download_announcment/:announcement_id',
 
   // Audit Logs apis
   GET_PROFILE_AUDIT_LOGS: 'api/auth/get-profile-audit-logs',
@@ -299,19 +298,20 @@ export const DATA_API_CONSTANT = {
   UPDATE_ORG_ROLE: 'api/config/update-role',
   DELETE_ORG_ROLE: 'api/config/delete-role',
 
-    //Work From Home api's (wfhrequest)
+  //Work From Home api's (wfhrequest)
   ADD_WFH_REQUEST: 'api/remote-work/add-Wfh-Request',
   GET_WFH_REQUEST: 'api/remote-work/get_wfh_request',
   UPDATE_WFH_REQUEST: 'api/remote-work/edit_wfh_request',
   DELETE_WFH_REQUEST: 'api/remote-work/remove_wfh_request',
   ADMIN_STATUS_UPDATE: 'api/remote-work/update-wfh-status', // update api for admin side (Approved/ rejected)
 
-// Reporting manager api's
-GET_USERS_REPORTING_LIST: 'api/auth/get-users-reporting-list',
-GET_MANAGER_LIST: 'api/auth/get-managers-list',
-ADD_MANAGER: 'api/auth/add-manager',
-ASSIGN_MANAGER: 'api/auth/assign-reporting-manager',
-UPDATE_REPORTING_MANAGER: 'api/auth/updateUserReportingManager',
-DELETE_REPORTING_MANAGER: 'api/auth/deleteReportingManager/:manager_id',
-REMOVE_USER_REPORTING_MANAGER: 'api/auth/removeUserReportingManager'
+  // Reporting manager api's
+  GET_USERS_REPORTING_LIST: 'api/auth/get-users-reporting-list',
+  GET_MANAGER_LIST: 'api/auth/get-managers-list',
+  ADD_MANAGER: 'api/auth/add-manager',
+  ASSIGN_MANAGER: 'api/auth/assign-reporting-manager',
+  UPDATE_REPORTING_MANAGER: 'api/auth/updateUserReportingManager',
+  DELETE_REPORTING_MANAGER: 'api/auth/deleteReportingManager/:manager_id',
+  REMOVE_USER_REPORTING_MANAGER: 'api/auth/removeUserReportingManager',
+  TEAMS_DIRECTORY: 'api/teams/get-team-tree',
 };

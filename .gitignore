@@ -26,4 +26,4 @@ public/manage/.out/
 # Dependency lock files
 package-lock.json
 yarn.lock
-pnpm-lock.yaml
+pnpm-lock.yaml.DS_Store

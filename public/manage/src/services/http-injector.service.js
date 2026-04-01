@@ -1245,6 +1245,12 @@ const removeUserReportingManager = (payload) => {
   );
 };
 
+const getTeamsDirectory = () => {
+  return httpGetService.getDataFromAPI(
+    DATA_API_CONSTANT.TEAMS_DIRECTORY
+  );
+}
+
 // Assign the object to a variable first
 const authService = {
   login,
@@ -1492,7 +1498,8 @@ const authService = {
   assignReportingManager,
   updateReportingManager,
   removeUserReportingManager,
-  deleteReportingManager
+  deleteReportingManager,
+  getTeamsDirectory
 };
 
 export default authService;
